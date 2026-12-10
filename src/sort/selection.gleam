@@ -16,7 +16,7 @@ fn del_value(data: List(Int), value) {
 fn sort_pass(data: List(Int), acc: List(Int)) {
   case data {
     [first, ..rest] -> {
-      let max =  list.fold(rest, first, int.max)
+      let max = list.fold(rest, first, int.max)
       sort_pass(del_value(data, max), [max, ..acc])
     }
     [] -> acc

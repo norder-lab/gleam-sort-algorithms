@@ -1,5 +1,5 @@
-import gleam/time/timestamp
 import gleam/time/duration
+import gleam/time/timestamp
 
 import gleam/int
 
@@ -22,15 +22,14 @@ pub fn main() {
 }
 
 fn sort(data: List(Int), sorted) {
-
   let start = timestamp.system_time()
   let sorted_data: List(Int) = sorted(data)
   let elapsed = timestamp.difference(start, timestamp.system_time())
 
   echo data
   echo sorted_data
-  echo duration.to_seconds(elapsed) // sec
-
+  echo duration.to_seconds(elapsed)
+  // sec
 }
 
 fn gen_random_data(len: Int) -> List(Int) {
