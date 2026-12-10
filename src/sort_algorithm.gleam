@@ -4,11 +4,13 @@ import gleam/time/duration
 import gleam/int
 
 import sort/bubble
+import sort/selection
 
 // # sort menu
 //
 // 1. bubble
-// 2. comming soon
+// 2. selection
+// 3. comming soon
 //
 // # call
 //
@@ -16,7 +18,7 @@ import sort/bubble
 
 pub fn main() {
   let data: List(Int) = gen_random_data(20)
-  sort(data, bubble.sorted)
+  sort(data, selection.sorted)
 }
 
 fn sort(data: List(Int), sorted) {
